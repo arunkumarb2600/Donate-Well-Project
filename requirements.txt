@@ -1,0 +1,5 @@
+flask
+Flask-PyMongo
+stripe
+dotenv
+sendgrid
